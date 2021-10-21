@@ -77,3 +77,7 @@ After running Maven Build again:
 *  Navigate to the ‘target’ directory outside of Eclipse. Expand maven-lab-0.0.1-
 SNAPSHOT-jar-with-dependencies.jar (you can use a tool like 7zip to open an
 archive) and describe its contents in your Lab Report. Is it what you expected? It looks like the snapshot is just what is within the target\classes folder as well as the pom.xml files. It has the ConsoleApp.class file within edu\studio\sample. I expected the snapshot to be of the project prior to the addition of the target folder, but it's actually the opposite.
+
+The command line output "Hello Maven" after running the given command.
+
+Overall, I learned a little bit more about how Maven works and what it can do (creating directories and files, downloading from plugins, etc.). I think this lab was overall very straightforward and not too confusing!
