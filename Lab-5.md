@@ -65,8 +65,8 @@ After running Maven Test:
 * How many tests were run? Name the test(s). Only one test ran, it was called "edu.studio.sample.SampleTest"
 * Search the Console output for the word “plugin”. List all plugins found in the output
 in your Lab Report.
-> --- maven-resources-plugin:2.6:resources (default-resources) @ maven-lab --- 
-> --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-lab ---
-> --- maven-resources-plugin:2.6:testResources (default-testResources) @ maven-lab ---
-> --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ maven-lab ---
-> --- maven-surefire-plugin:2.22.2:test (default-test) @ maven-lab ---
+* --- maven-resources-plugin:2.6:resources (default-resources) @ maven-lab --- 
+* --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-lab ---
+* --- maven-resources-plugin:2.6:testResources (default-testResources) @ maven-lab ---
+* --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ maven-lab ---
+* --- maven-surefire-plugin:2.22.2:test (default-test) @ maven-lab ---
