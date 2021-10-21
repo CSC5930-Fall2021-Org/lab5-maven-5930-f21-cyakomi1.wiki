@@ -2,10 +2,10 @@ Welcome to the lab5-maven-5930-f21-cyakomi1 wiki!
 
 -PART 1-
 pom.xml key sections:
-- overall project (surrounds entire file)
-- properties
-- build (has plugins and plugin details such as execution, artifacts, etc.)
-- dependencies
+* overall project (surrounds entire file)
+* properties
+* build (has plugins and plugin details such as execution, artifacts, etc.)
+* dependencies
 
 -PART 2-
 Output:
@@ -29,13 +29,11 @@ Output:
 It appears that running the project took a snapshot of the maven-lab, it ran JAR and downloaded a plugin, then deleted some file/folder from the repo. The build recorded a success and as well as how long it took to run and when it finished.
 
 Maven build...
-a. Was your build successful? Yes!
-b. Where is the compiled code (i.e., where are the *.class files), according to the
-output? C:\github-repo\lab5-maven-5930-f21-cyakomi1\target\classes
-c. Outside of Eclipse, navigate to the directory in your answer to (b). (Hint: Right-click
-project->Show In->System Explorer.) How many compiled source classes are there?
-How many compiled test classes? Is this what you expected? There is one class in there called ConsoleApp.class located at C:\github-repo\lab5-maven-5930-f21-cyakomi1\target\classes\edu\studio\sample. The output said it was compiling only one source file, so I only expected to see one. However, I did not realize that there would be 3 additional folders that would hold the class.
-d. Copy the Console output to your Lab Report. (Omit any SLF4J warnings from the
+* Was your build successful? Yes!
+* Where is the compiled code (i.e., where are the *.class files), according to the
+* output? C:\github-repo\lab5-maven-5930-f21-cyakomi1\target\classes
+* Outside of Eclipse, navigate to the directory in your answer to (b). (Hint: Right-click project->Show In->System Explorer.) How many compiled source classes are there? How many compiled test classes? Is this what you expected? There is one class in there called ConsoleApp.class located at C:\github-repo\lab5-maven-5930-f21-cyakomi1\target\classes\edu\studio\sample. The output said it was compiling only one source file, so I only expected to see one. However, I did not realize that there would be 3 additional folders that would hold the class.
+* Copy the Console output to your Lab Report. (Omit any SLF4J warnings from the
 output.)
 `[INFO] Scanning for projects...`
 `[INFO] `
