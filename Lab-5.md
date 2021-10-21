@@ -56,3 +56,17 @@ output.)
 `[INFO] Total time:  1.367 s`
 `[INFO] Finished at: 2021-10-21T15:11:06-04:00`
 `[INFO] ------------------------------------------------------------------------`
+
+After running Maven clean again, the target folder was deleted.
+
+After running Maven Test:
+* Was anything new compiled this time? What was it and where is it located? Two source files were compiled. One is located in C:\github-repo\lab5-maven-5930-f21-cyakomi1\target\classes and the other is in C:\github-repo\lab5-maven-5930-f21-cyakomi1\target\test-classes.
+* Did your tests pass? Yes, the test passed.
+* How many tests were run? Name the test(s). Only one test ran, it was called "edu.studio.sample.SampleTest"
+* Search the Console output for the word “plugin”. List all plugins found in the output
+in your Lab Report.
+> --- maven-resources-plugin:2.6:resources (default-resources) @ maven-lab --- 
+> --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-lab ---
+> --- maven-resources-plugin:2.6:testResources (default-testResources) @ maven-lab ---
+> --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ maven-lab ---
+> --- maven-surefire-plugin:2.22.2:test (default-test) @ maven-lab ---
