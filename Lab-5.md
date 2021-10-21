@@ -70,3 +70,10 @@ in your Lab Report.
 * --- maven-resources-plugin:2.6:testResources (default-testResources) @ maven-lab ---
 * --- maven-compiler-plugin:3.1:testCompile (default-testCompile) @ maven-lab ---
 * --- maven-surefire-plugin:2.22.2:test (default-test) @ maven-lab ---
+
+After running Maven Build again:
+*  What is the final output of the package phase? It appears as though it did the exact same thing as the Maven test, except it first deleted the target folder and then recreated it.
+*  What new plugin was invoked to produce the final output? maven-clean-plugin:2.5:clean (default-clean) @ maven-lab
+*  Navigate to the ‘target’ directory outside of Eclipse. Expand maven-lab-0.0.1-
+SNAPSHOT-jar-with-dependencies.jar (you can use a tool like 7zip to open an
+archive) and describe its contents in your Lab Report. Is it what you expected? It looks like the snapshot is just what is within the target\classes folder as well as the pom.xml files. It has the ConsoleApp.class file within edu\studio\sample. I expected the snapshot to be of the project prior to the addition of the target folder, but it's actually the opposite.
