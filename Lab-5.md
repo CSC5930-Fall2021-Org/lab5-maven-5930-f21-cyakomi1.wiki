@@ -1,6 +1,9 @@
 Welcome to the lab5-maven-5930-f21-cyakomi1 wiki!
 
 -PART 1-
+Directory Structure:
+The main directory contains Maven Dependencies as well as two folders within the src folder: main and test. Both of those folders have java, edu, sample, and studio folders within them. The directory also has a pom.xml file and a README.md.
+
 pom.xml key sections:
 * overall project (surrounds entire file)
 * properties
