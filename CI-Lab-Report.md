@@ -1,3 +1,3 @@
 Jenkins allows you to keep track of many different projects, their builds, as well as different versions of the builds. The build are identified by the following columns: the status of the build, the "weather report," the name, the last success, the last failure, the last duration, and the # of issues. The last build failure was Jul 31, 2021 1:00:07 AM. The reason it failed was because of a failed test result. The build that ran the longest had the most build failures, so I assume there is a correlation between failing results and time.
 
-![](\images\CI Lab Report 1)
+![](https://github.com/cyakomi1/lab5-maven-5930-f21-cyakomi1/blob/main/images/CI Lab Report 1)
